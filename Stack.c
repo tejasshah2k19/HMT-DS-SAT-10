@@ -40,6 +40,19 @@ void display()
     }
 }
 
+void peek(){
+    if(top == -1){
+        printf("\nStack empty");
+    }else{
+        printf("\n%d ",stack[top]); 
+    }
+}
+
+void peep(int location){
+    int index = top - location + 1; 
+    printf("\n%d ",stack[index]); 
+}
+
 int main()
 {
 
@@ -55,7 +68,7 @@ int main()
     pop();
     display(); // 30 20 10
     
-
+    peep(2);
 
     return 0;
 }
