@@ -1,7 +1,8 @@
 
 
-1) time complexity 
-2) space complexity 
+1) time complexity  -- number of instructions 
+2) space complexity -- memory 
+
 
 
 
@@ -45,7 +46,7 @@ Compiler
 code ? language ? 
     C C++ Java Python 
     ?
-    C --- Java 
+    C --- Java --leet code 
 
 
 
@@ -215,6 +216,54 @@ inputData() -> scan
 printData() -> print 
 
 -----------------------------------------------------------------------------------------------------
+
+
+STACK 
+
+Lifo -> last in first out 
+
+whatsapp message 
+gmail  mail 
+photo 
+call log -- history 
+
+plate 
+
+
+stack 
+a + b 
+a + b * c 
+
+
+insert  --- PUSH 
+remove  --- POP 
+display --- display 
+            peep 
+            peak 
+
+
+PUSH 
+
+display 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
