@@ -1,7 +1,8 @@
 #include <stdio.h>
 #define SIZE 5
 
-int arr[] = {50, -40, 130, 17, 10};
+// int arr[] = {50, -40, 130, 17, 10};
+int arr[] = {50, 40,30,20,10};
 
 void display()
 {
@@ -27,7 +28,11 @@ void bubbleSort()
                 arr[j] = arr[j + 1];
                 arr[j + 1] = tmp;
             }
+            //
         }
+        printf("\nAfter Pass %d Complete : ",i+1);
+        display();
+
     }
 }
 

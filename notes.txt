@@ -297,6 +297,8 @@ Sorting
     2) selection sort 
     3) insertion sort 
     4) merge sort 
+        1) 2 sorted array - merge 
+        2) 1 single array - merge - recursion 
     5) quick sort 
 
 
