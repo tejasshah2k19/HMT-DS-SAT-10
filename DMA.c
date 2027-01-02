@@ -2,6 +2,11 @@
 #include<stdlib.h> 
 
 
+struct student{
+    char name[30];
+    int fees; 
+};
+
 
 int main(){
 
@@ -9,26 +14,43 @@ int main(){
     int *a;
     int *arr;//0
     int i;
+    struct student s; 
+    struct student *p; 
 
-    a  = (int*)malloc(sizeof(int));//4
-    arr = (int*) calloc(5,sizeof(int)); 
+    // a  = (int*)malloc(sizeof(int));//4
+    // arr = (int*) calloc(5,sizeof(int)); 
 
-    printf("Enter num");
-    scanf("%d",a);
-    printf(" a = %d",*a);
+    // printf("Enter num");
+    // scanf("%d",a);
+    // printf(" a = %d",*a);
     
-    for(i=0;i<5;i++){
-        printf("Enter value");
-        scanf("%d",&arr[i]);
-    }
+    // for(i=0;i<5;i++){
+    //     printf("Enter value");
+    //     scanf("%d",&arr[i]);
+    // }
     
-    for(i=0;i<5;i++){
-        printf(" %d", arr[i]);
-    }
+    // for(i=0;i<5;i++){
+    //     printf(" %d", arr[i]);
+    // }
     
 
-    free(a);
- 
+    // free(a);
+    // free(arr);
+
+    p = (struct student*)malloc(sizeof(struct student));
+    //struct member dot operator
+    //struct member pointer -> arrow operator 
+
+    // printf("Enter name and fees");
+    // scanf("%s%d",&s.name,&s.fees); 
+
+    // printf(" Name = %s  Fees = %d ",s.name,s.fees);    
+
+
+    printf("Enter name and fees");
+    scanf("%s%d",&p->name,&p->fees); 
+
+    printf(" Name = %s  Fees = %d ",p->name,p->fees);    
 
     return 0;
 }
